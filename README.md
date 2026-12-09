@@ -1,92 +1,145 @@
-<!-- Sandipan Nayek | Cyberpunk engineering profile -->
-<p align="center"><img src="assets/header.svg" width="100%" alt="Sandipan Nayek — Full-stack engineering" /></p>
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2DDEFF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Software+Engineering+%7C+Product+Engineering;Building+interfaces+with+purpose;Design.+Develop.+Deploy.+Repeat." alt="Developer roles" /></p>
+<!-- CYBERPUNK NEON PROFILE FOR: Sandipan Nayek -->
+
+<!-- Typing SVG Header -->
 <p align="center">
-<a href="https://www.linkedin.com/in/sandipan-nayek"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0878B9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:nayek.sandipan1916@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-FF2DF7?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/SandipanNayek16"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.instagram.com/_sandi.pan_"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-7639C8?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=FF2DF7&center=true&vCenter=true&width=900&lines=Hi+%F0%9F%91%8B+I+am+Sandipan+Nayek;FullStack+Developer+%7C+Web+Developer;CSE+Student;+%F0%9F%94%A5" alt="Typing SVG" />
 </p>
 
-## 01 / System identity
+<!-- Neon Avatar + Tagline -->
+<p align="center">
+  <!-- Replace the src below with your own avatar image/GIF link if you want -->
+  <img src="https://github.com/rahulbanerjee26/githubAboutMeGenerator/raw/main/icons/giphy.gif" width="220" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e64aad81-bc4b-4349-9c47-077fa8684cf6" width="500" />
+</p>
+
+
+<h3 align="center">
+  <span style="color:#FF2DF7">FullStack Developer</span> • 
+  <span style="color:#2DDEFF">Web Developer</span> • 
+  <span style="color:#A5FF2D">CSE Student</span>
+</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+</p>
+
+<!-- Neon Info Panel -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Focus-Frontend%20%26%20Web%20Dev-ff2df7?style=for-the-badge&logo=visualstudiocode&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-2ddeff?style=for-the-badge&logo=hyper&logoColor=ffffff" />
+  <img src="https://img.shields.io/badge/Theme-Cyberpunk%20Neon-a5ff2d?style=for-the-badge&logo=github&logoColor=000000" />
+</div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+</p>
+
+
+## 🧬 About Me
 
 ```yaml
-name: Sandipan Nayek
-location: India
-education: B.Tech Computer Science and Engineering, VIT Bhopal (2022–2026)
-experience: Full Stack Developer Intern, Lex AI Platform (Feb–May 2025)
-focus: [Full-stack engineering, Product engineering, Creative development]
-interests: [3D web, Motion design, UI/UX, Cloud deployment]
-status: Open to software engineering opportunities
+name: "Sandipan Nayek"
+location: "India, IN"
+education: "B.Tech CSE @ VIT Bhopal"
+roles:
+  - "Frontend Developer"
+  - "Web Developer"
+  - "CSE Student"
+interests:
+  - "Creative Web Animations"
+  - "Game Development"
+  - "UI/UX & Interaction Design"
+current_focus: "Building aesthetic, interactive web experiences"
+vibe: "Cyberpunk, neon, clean but playful"
+philosophy: "Build. Break. Glow. Repeat — with self-love."
+```
+## 🧠 Tech Stack – Neon Grid
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,threejs,cs,cpp,python,java,mongodb,mysql,git,github,figma,blender,vscode&theme=light" />
+</p>
+
+## ⚡ Cyber Stats Hub
+
+<div align="center">
+
+  <!-- Streak full width -->
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com?user=SandipanNayek16&theme=neon-dark&ring=FF2DF7&fire=FF2DF7&currStreakLabel=2DDEFF&sideLabels=A5FF2D&dates=FFFFFF&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" />
+
+  <br/><br/>
+
+  <!-- GitHub Profile Summary Cards -->
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SandipanNayek16&theme=radical" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SandipanNayek16&theme=radical&utcOffset=5.5" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SandipanNayek16&theme=radical" />
+
+</div>
+
+## 🏆 Neon Trophy Wall
+
+<p align="center">
+  <img src="https://git-jadugar-trophies.vercel.app/api/panels?username=SandipanNayek16&theme=vampire&no-frame=true&margin-w=10&margin-h=10" />
+</p>
+
+## 📈 Holographic Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SandipanNayek16&theme=react-dark&bg_color=0D1117&color=2DDEFF&line=FF2DF7&point=A5FF2D&hide_border=true&area=true&custom_title=Sandipan%20Nayek's%20Cyber%20Activity%20Grid" />
+</p>
+
+
+## 🎮 Cyberpunk Terminal
+
+```bash
+$ whoami
+> sandipan_nayek
+
+$ roles
+> "Frontend Developer" "Web Developer" "CSE Student"
+
+$ now_playing
+> Crafting neon-lit UI, smooth animations & responsive layouts
+
+$ next_mission
+> Deploy more interactive projects and level up my web dev game
 ```
 
-I build full-stack applications that combine responsive interfaces, reliable APIs and thoughtful product design. My interests span authentication, database-backed workflows, interactive 3D experiences and deployment.
+## 🔗 Neon Social Dock
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+<p align="center">
+  <a href="https://www.instagram.com/_sandi.pan_?igsh=aGV4dnNqd3k0Zmhw&utm_source=qr">
+    <img src="https://img.shields.io/badge/Instagram-FF2DF7?style=for-the-badge&logo=instagram&logoColor=ffffff" />
+  </a>
+  <a href="mailto:nayek.sandipan1916@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-2DDEFF?style=for-the-badge&logo=gmail&logoColor=ffffff" />
+  </a>
+  <a href="https://github.com/SandipanNayek16">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=ffffff" />
+  </a>
+</p>
 
-## 02 / Selected builds
+## 🧩 Featured Skills (Frontend Side-Quests)
 
-| Project | Engineering highlights | Explore |
-| --- | --- | --- |
-| **TaskForge** | Project and task management, JWT authentication, role-based authorization, PostgreSQL, FastAPI, React, Docker | [Live](https://frontend-task-forge.vercel.app/) · [Source](https://github.com/SandipanNayek16/Task-Forge) |
-| **AI Resume Analyzer** | Resume analysis, job description matching, ATS feedback, React, TypeScript, Zustand, Puter.js | [Live](https://ai-resume-analyzer-mu-green.vercel.app/) |
-| **Kinex Keyboards** | 3D e-commerce, Next.js, React Three Fiber, Prismic CMS, Stripe | [Live](https://kinex-keyboards.vercel.app/) · [Source](https://github.com/SandipanNayek16/Kinex-Keyboards) |
-| **Luxury Automotive Platform** | Motion-led interface, GSAP, Framer Motion, responsive design | [Live](https://luxury-automotive-platform.vercel.app/) |
-| **Interactive Weather** | Weather API, TypeScript, Chart.js, responsive data visualization | [Live](https://sandy-weather-app.vercel.app/) |
+🔮 Building animated, responsive UIs with HTML, CSS, JS & React
 
-## 03 / Technology arsenal
+🎨 Crafting aesthetic layouts with attention to spacing & typography
 
-**Languages**
+🕹️ Exploring game dev & interactions (Three.js / basic 3D / animations)
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp,html,css&theme=dark" alt="JavaScript, TypeScript, Python, Java, C++, HTML, CSS" />
+🧪 Experimenting with creative web experiences and micro-interactions
 
-**Frontend & creative engineering**
+## 🦖 Mini Game Zone
+<p align="center">
+  <img src="https://github.com/DrDead0/DrDead0/blob/main/img/banner4.gif" width="900" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07fcbf5b-d808-42c0-957b-ca62bb1f90c7"  width="900" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs,figma&theme=dark" alt="React, Next.js, Tailwind, Vite, Three.js, Figma" />
-
-GSAP · Framer Motion · React Three Fiber · WebGL · Zustand
-
-**Backend & data**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mysql&theme=dark" alt="Node.js, Express, FastAPI, PostgreSQL, MySQL" />
-
-REST APIs · SQL · JWT · Neon PostgreSQL
-
-**Cloud & tooling**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vercel,vscode&theme=dark" alt="AWS, Docker, Git, GitHub, Vercel, VS Code" />
-
-Render · Railway · Stripe · Prismic CMS
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-## 04 / Experience
-
-**Lex AI Platform — Full Stack Developer Intern**  
-Remote · February–May 2025
-
-## 05 / GitHub telemetry
-
-<p align="center"><img width="85%" src="https://streak-stats.demolab.com?user=SandipanNayek16&theme=dark&background=0D1117&ring=FF2DF7&fire=FF2DF7&currStreakLabel=2DDEFF&hide_border=true" alt="Contribution streak" /></p>
-<p align="center"><img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SandipanNayek16&theme=radical" alt="GitHub stats" /> <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SandipanNayek16&theme=radical" alt="Repository languages" /></p>
-<p align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SandipanNayek16&bg_color=0D1117&color=2DDEFF&line=FF2DF7&point=A5FF2D&hide_border=true&area=true" alt="Contribution activity graph" /></p>
-
-## 06 / Contribution arcade
-
-<!-- These two assets appear after the first successful workflow run. -->
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SandipanNayek16/SandipanNayek16/output/snake-dark.svg" /><img width="100%" src="https://raw.githubusercontent.com/SandipanNayek16/SandipanNayek16/output/snake.svg" alt="Animated contribution snake" /></picture></p>
-<p align="center"><img width="100%" src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" /></p>
-
-## 07 / Terminal
-
-```text
-> whoami
-  sandipan_nayek
-> mission
-  Build useful products with expressive interfaces.
-> next
-  Ship. Learn. Iterate.
-```
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=SandipanNayek16&label=Profile%20Views&color=ff2df7&style=flat-square" alt="Profile views" /></p>
-<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting — build, break, glow, repeat" /></p>
+## 👁️ Visitor Count
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=SandipanNayek16&label=Profile%20Views&color=FF2DF7&style=for-the-badge" />
+</p>
+<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=2000&color=A5FF2D&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+cyberpunk+space+%F0%9F%94%A5;" /> </p>
