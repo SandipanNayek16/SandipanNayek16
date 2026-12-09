@@ -86,7 +86,11 @@ philosophy: "Build. Break. Glow. Repeat — with self-love."
 ## 📈 Holographic Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SandipanNayek16&theme=react-dark&bg_color=0D1117&color=2DDEFF&line=FF2DF7&point=A5FF2D&hide_border=true&area=true&custom_title=Sandipan%20Nayek's%20Cyber%20Activity%20Grid" />
+  <img
+    width="100%"
+    alt="Sandipan's Cyber Activity Grid"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SandipanNayek16&theme=react-dark&bg_color=0D1117&color=2DDEFF&title_color=FF2DF7&line=FF2DF7&point=A5FF2D&area=true&area_color=FF2DF7&hide_border=true&radius=16&height=350&custom_title=Sandipan%20Nayek%27s%20Cyber%20Activity%20Grid"
+  />
 </p>
 
 
