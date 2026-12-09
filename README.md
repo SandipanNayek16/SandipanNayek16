@@ -73,53 +73,10 @@ Philosophy: "Build. Break. Learn. Glow. Repeat."
 ## 🧠 Tech Stack – Neon Grid
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,cpp,cs,react,nextjs,tailwind,vite,threejs,nodejs,express,fastapi,postgres,mysql,mongodb,aws,docker,vercel,netlify,git,github,vscode,figma,blender,npm,yarn,tensorflow,md&theme=dark&perline=16" alt="Tech Stack" />
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs&theme=dark" />
-</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=gsap&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Framer%20Motion-FF2DF7?style=for-the-badge&logo=framer&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/React%20Three%20Fiber-2DDEFF?style=for-the-badge&logo=react&logoColor=000000" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/REST%20APIs-FF2DF7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/Web%20Security-2DDEFF?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Neon%20PostgreSQL-00E599?style=for-the-badge&logo=neon&logoColor=000000" />
-  <img src="https://img.shields.io/badge/SQL-2DDEFF?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,netlify&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=000000" />
-  <img src="https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=ffffff" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,blender,npm&theme=dark" />
-</p>
-
-## ⚡ Cyber Stats Hub
 
 <div align="center">
 
