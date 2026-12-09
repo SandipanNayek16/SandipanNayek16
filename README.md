@@ -138,12 +138,11 @@ $ next_mission
 <p align="center">
   <img src="https://github.com/DrDead0/DrDead0/blob/main/img/banner4.gif" width="900" />
 </p>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/07fcbf5b-d808-42c0-957b-ca62bb1f90c7"  width="900" />
-</p>
+
 
 ## 👁️ Visitor Count
-<p align="left">
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=SandipanNayek16&label=Profile%20Views&color=FF2DF7&style=for-the-badge" />
 </p>
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=2000&color=A5FF2D&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+cyberpunk+space+%F0%9F%94%A5;" /> </p>
+<p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for visiting — build, break, glow, repeat" /></p>
